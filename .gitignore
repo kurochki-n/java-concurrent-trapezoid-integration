@@ -1,0 +1,17 @@
+# Результаты сборки Java
+*.class
+*.jar
+/build/
+/out/
+
+# Локальные настройки IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Служебные файлы ОС
+.DS_Store
+Thumbs.db
